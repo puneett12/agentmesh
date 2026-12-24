@@ -4,13 +4,11 @@ Specialist AI agents, coordinated for real work.
 
 Submit one brief. Agent Mesh selects the right specialists, builds a workflow, routes each step to a model provider, and returns a single synthesized result.
 
-**Repository:** https://github.com/htmw/F2026-T2-Phoenix
-
-**Wiki:** https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/Home.md
+**Repository:** https://github.com/puneett12/agentmesh
 
 ## Deploy to Render (one click)
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/htmw/F2026-T2-Phoenix)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/puneett12/agentmesh)
 
 The Blueprint provisions Redis (Key Value), the FastAPI backend, and the Next.js
 frontend; Supabase supplies PostgreSQL and Google authentication. Render prompts for the
@@ -128,7 +126,6 @@ Production URL: https://agent-mesh-web.onrender.com
 
 | Doc | Link |
 |-----|------|
-| Wiki | [GitHub Wiki](https://github.com/htmw/F2026-T2-Phoenix/wiki) |
 | Architecture | [`docs/architecture.md`](docs/architecture.md) |
 | ADRs | [`docs/adr/`](docs/adr/) |
 | Interface system | [`DESIGN.md`](DESIGN.md) |
