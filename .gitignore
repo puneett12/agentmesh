@@ -1,0 +1,58 @@
+# ---- Secrets: never commit real env files ----
+# Local secrets live in `.env` only (copy from `.env.example`).
+.env
+.env.local
+.env.*.local
+# Accidental double-extension / misnamed copies
+.env.example.env
+.env.env
+*.pem
+*.key
+secrets/
+
+# Keep the committed template:
+!.env.example
+
+# Generated deliverables (user files, not source)
+data/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage*
+coverage.xml
+htmlcov/
+
+# ---- Node / Next.js ----
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# ---- Editors / OS ----
+.DS_Store
+**/.DS_Store
+.idea/
+*.swp
+* 2
+*.orig
+
+# ---- Local data ----
+*.log
+*.sqlite3
+
+# Optional local screenshot helpers (not required to build/run)
+frontend/scripts/capture-sprint2-screens.mjs
