@@ -3,8 +3,8 @@
 ## Supported path (recommended)
 
 ```bash
-git clone https://github.com/htmw/F2026-T2-Phoenix.git
-cd F2026-T2-Phoenix
+git clone https://github.com/puneett12/agentmesh.git
+cd agentmesh
 cp .env.example .env
 # Fill in the Supabase project, publishable key, and database connection values.
 docker compose up --build
