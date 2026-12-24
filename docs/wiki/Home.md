@@ -371,7 +371,6 @@ From Sprint 0 — *Who we're building Agent Mesh for*:
 - [Backend](https://github.com/puneett12/agentmesh/tree/main/backend)
 - [Docs / ADRs / Agile / Wiki](https://github.com/puneett12/agentmesh/tree/main/docs)
 - **Final submission repository:** [https://github.com/htmw/F2026-T2-Phoenix](https://github.com/htmw/F2026-T2-Phoenix)
-- Pending uploads tracker: [`MISSING_SUBMISSION_FILES.md`](https://github.com/htmw/F2026-T2-Phoenix/blob/main/MISSING_SUBMISSION_FILES.md)
 - Audit checklist: [`docs/AUDIT_CHECKLIST_SPRINT0-2.md`](https://github.com/puneett12/agentmesh/blob/main/docs/AUDIT_CHECKLIST_SPRINT0-2.md)
 
 ```bash

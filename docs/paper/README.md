@@ -1,11 +1,8 @@
 # Technical paper
 
-Upload the CS 691 technical paper here as:
+The CS 691 technical paper is in the wiki folder:
 
-[`CS691_Technical_Paper.pdf`](./CS691_Technical_Paper.pdf)
+- [PDF](../wiki/AgentMesh_Technical_Paper_IEEE.pdf)
+- [Word document](../wiki/AgentMesh_Technical_Paper_IEEE.docx)
 
-Canonical GitHub link (ready for submission once the file exists):
-
-https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/paper/CS691_Technical_Paper.pdf
-
-Do not invent paper content in this repository.
+Sprint 2 draft: [PDF](./AgentMesh_Sprint2_Technical_Paper_Draft.pdf) | [Word document](./AgentMesh_Sprint2_Technical_Paper_Draft.docx)

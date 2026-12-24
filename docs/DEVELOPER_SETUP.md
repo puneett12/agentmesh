@@ -49,4 +49,4 @@ Do not push to the course remote `htmw/F2026-T2-Phoenix` from this finalization 
 
 ## Technical paper
 
-Not part of this repository’s authored content. Owner supplies separately — see [`MISSING_SUBMISSION_FILES.md`](../MISSING_SUBMISSION_FILES.md).
+See [`docs/wiki/AgentMesh_Technical_Paper_IEEE.pdf`](wiki/AgentMesh_Technical_Paper_IEEE.pdf).

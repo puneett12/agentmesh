@@ -131,7 +131,7 @@ Production URL: https://agent-mesh-web.onrender.com
 | Interface system | [`DESIGN.md`](DESIGN.md) |
 | UX rebuild plan | [`docs/UX_REBUILD_PLAN.md`](docs/UX_REBUILD_PLAN.md) |
 | Sprint 0–2 audit | [`docs/AUDIT_CHECKLIST_SPRINT0-2.md`](docs/AUDIT_CHECKLIST_SPRINT0-2.md) |
-| Technical paper (owner upload) | [`docs/paper/CS691_Technical_Paper.pdf`](docs/paper/CS691_Technical_Paper.pdf) |
+| Technical paper | [`docs/wiki/AgentMesh_Technical_Paper_IEEE.pdf`](docs/wiki/AgentMesh_Technical_Paper_IEEE.pdf) |
 
 
 ## Development
